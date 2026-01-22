@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+    <meta charset="UTF-8">
+    <title>予定表</title>
+    <link rel="stylesheet" href="./style.css">
+
+  </head>
+    
+  <body>
+  <div class="container">
+  <header>
+    <h1>私の人生お任せボード <span style="font-size:0.6em; color:#666;">v3.1 🌟 Zoltolac</span></h1>
+    <div class="input-row">
+      <input type="text" id="inputTitle" placeholder="タイトル (例: 大事なプレゼン)">
+      <select id="categorySelect">
+        <option value="work">仕事</option>
+        <option value="life">生活</option>
+        <option value="idea">アイデア</option>
+      </select>
+    </div>
+    <div class="input-row">
+      <input type="number" id="inputMoney" placeholder="予算 (円)">
+      <select id="inputImportance">
+        <option value="1">重要度: ★</option>
+        <option value="2">重要度: ★★</option>
+        <option value="3" selected>重要度: ★★★</option>
+        <option value="4">重要度: ★★★★</option>
+        <option value="5">重要度: ★★★★★</option>
+      </select>
+      <button id="addBtn">追加する</button>
+    </div>
+    <textarea id="inputDesc" placeholder="詳細メモ..."></textarea>
+  </header>
+
+  <div class="filters">
+    <button class="filter-btn active" data-filter="all">すべて</button>
+    <button class="filter-btn" data-filter="work">仕事</button>
+    <button class="filter-btn" data-filter="life">生活</button>
+    <button class="filter-btn" data-filter="idea">アイデア</button>
+  </div>
+
+  <div id="cardContainer" class="card-grid"></div>
+</div>
+    <script  src="./script.js"></script>
+
+  </body>
+  
+</html>

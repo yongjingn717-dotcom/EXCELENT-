@@ -1,0 +1,25 @@
+/* 追加・変更分 */
+.fortune-result {
+  background: linear-gradient(135deg, #6366f1, #a855f7);
+  color: white;
+  padding: 10px;
+  border-radius: 8px;
+  margin-top: 10px;
+  font-size: 0.8rem;
+  line-height: 1.4;
+  text-align: left;
+  animation: shine 1s ease;
+}
+
+.lucky-zodiac {
+  display: block;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-bottom: 3px;
+  color: #fbbf24; /* ゴールド */
+}
+
+@keyframes shine {
+  from { filter: brightness(1.5); opacity: 0; }
+  to { filter: brightness(1); opacity: 1; }
+}
